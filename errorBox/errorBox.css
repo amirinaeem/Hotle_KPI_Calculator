@@ -1,0 +1,38 @@
+/* ===========================================================
+   errorBox.css — Error Box Styling
+   -----------------------------------------------------------
+   Enhanced error styling with professional appearance
+   =========================================================== */
+
+.error-box {
+  background-color: #ffe8e8;
+  border: 1px solid #b00020;
+  color: #b00020;
+  padding: 0.8rem 1rem;
+  border-radius: var(--radius-small);
+  margin: 1rem 0;
+  font-weight: 500;
+  display: none;
+  box-shadow: 0 2px 4px rgba(176, 0, 32, 0.1);
+  position: relative;
+  padding-left: 2.5rem;
+}
+
+.error-box::before {
+  content: "";
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+}
+
+.error-box.show {
+  display: block;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}

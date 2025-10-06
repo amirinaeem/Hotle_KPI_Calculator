@@ -1,0 +1,81 @@
+/* ===========================================================
+   output.css — Result Display Styling
+   -----------------------------------------------------------
+   Enhanced output styling with calculator display appearance
+   =========================================================== */
+
+.output {
+  margin-top: 1.5rem;
+  background: var(--secondary);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+}
+
+.output h2 {
+  color: var(--primary);
+  margin-bottom: 1.2rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.output-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #e1e7f0;
+}
+
+.output-row:last-child {
+  border-bottom: none;
+}
+
+.output-label {
+  color: var(--text);
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.output-value {
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 1.1rem;
+  background: #fff;
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--radius-small);
+  border: 1px solid var(--border);
+  min-width: 120px;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.kpi-display {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.8rem;
+}
+
+.kpi-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 1rem;
+  background: #fff;
+  border-radius: var(--radius-small);
+  border: 1px solid var(--border);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.kpi-label {
+  font-weight: 500;
+  color: var(--text);
+}
+
+.kpi-value {
+  font-weight: 700;
+  color: var(--primary);
+  font-size: 1.1rem;
+}

@@ -1,0 +1,70 @@
+/* ===========================================================
+   input.css — Input Field Styling
+   -----------------------------------------------------------
+   Enhanced input styling with calculator-like appearance
+   =========================================================== */
+
+.inputs {
+  margin-bottom: 1.5rem;
+}
+
+.inputs h2 {
+  color: var(--primary);
+  margin-bottom: 1.2rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.inputs label {
+  display: block;
+  margin-bottom: 1.2rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.inputs input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border-radius: var(--radius-small);
+  border: 1px solid var(--border);
+  transition: all 0.2s ease;
+  font-size: 1rem;
+  background-color: #fafbfd;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.inputs input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(30, 77, 141, 0.15);
+  outline: none;
+  background-color: #fff;
+}
+
+.inputs input::placeholder {
+  color: #a0a8b8;
+  font-style: italic;
+}
+
+.input-field-group {
+  position: relative;
+  margin-bottom: 1.2rem;
+}
+
+.input-field-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+.input-field-group .input-icon {
+  position: absolute;
+  right: 1rem;
+  top: 2.5rem;
+  color: var(--primary);
+  font-size: 1.1rem;
+}
